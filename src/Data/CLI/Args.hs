@@ -36,7 +36,8 @@ data CLIArgs c = CLIArgs
 
 logLevels :: [(String, LogLevel)]
 logLevels =
-  [ ("debug", LevelDebug)
+  [ ("trace", LevelOther "trace")
+  , ("debug", LevelDebug)
   , ("info", LevelInfo)
   , ("warn", LevelWarn)
   , ("error", LevelError)
