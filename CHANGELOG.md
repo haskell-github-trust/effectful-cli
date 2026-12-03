@@ -1,3 +1,9 @@
+## [2.11.0](https://github.com/haskell-github-trust/effectful-cli/compare/2.10.1...2.11.0) (2026-12-03)
+
+### Features
+
+* handle trace level ([a935f71](https://github.com/haskell-github-trust/effectful-cli/commit/a935f71124d50a303a1ec70683594d27112d0280))
+
 ## [2.10.1](https://github.com/haskell-github-trust/effectful-cli/compare/2.10.0...2.10.1) (2026-11-24)
 
 ### Bug Fixes
